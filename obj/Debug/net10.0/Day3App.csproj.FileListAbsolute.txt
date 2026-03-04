@@ -1,0 +1,15 @@
+C:\Users\badim\Day3App\bin\Debug\net10.0\Day3App.exe
+C:\Users\badim\Day3App\bin\Debug\net10.0\Day3App.deps.json
+C:\Users\badim\Day3App\bin\Debug\net10.0\Day3App.runtimeconfig.json
+C:\Users\badim\Day3App\bin\Debug\net10.0\Day3App.dll
+C:\Users\badim\Day3App\bin\Debug\net10.0\Day3App.pdb
+C:\Users\badim\Day3App\obj\Debug\net10.0\Day3App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\badim\Day3App\obj\Debug\net10.0\Day3App.AssemblyInfoInputs.cache
+C:\Users\badim\Day3App\obj\Debug\net10.0\Day3App.AssemblyInfo.cs
+C:\Users\badim\Day3App\obj\Debug\net10.0\Day3App.csproj.CoreCompileInputs.cache
+C:\Users\badim\Day3App\obj\Debug\net10.0\Day3App.sourcelink.json
+C:\Users\badim\Day3App\obj\Debug\net10.0\Day3App.dll
+C:\Users\badim\Day3App\obj\Debug\net10.0\refint\Day3App.dll
+C:\Users\badim\Day3App\obj\Debug\net10.0\Day3App.pdb
+C:\Users\badim\Day3App\obj\Debug\net10.0\Day3App.genruntimeconfig.cache
+C:\Users\badim\Day3App\obj\Debug\net10.0\ref\Day3App.dll
